@@ -8,16 +8,20 @@ Original file is located at
 """
 
 import cv2
+import numpy as np
 
-def cargar_imagen(ruta_imagen):
-    imagen = cv2.imread(ruta_imagen, 1)
+def cargar_imagen(ruta_imagen : str) -> np.ndarray:
+    imagen = cv2.imread(ruta_imagen, cv2.IMREAD_COLOR)
     if imagen is None:
         raise FileNotFoundError(f"Error: No se pudo cargar la imagen '{ruta_imagen}'. Verifica la ruta y que sea .bmp")
     return imagen
 
-def convertir_a_grises(imagen_color):
+def convertir_a_grises(imagen_color : np.ndarray) -> np.ndarray:
     return cv2.cvtColor(imagen_color, cv2.COLOR_BGR2GRAY)
 
-def rgb_a_hexadecimal(red, green, blue):
-    # Se añade .upper() para que el formato hexadecimal se vea más limpio (ej. #FF0000)
-    return "#{:02x}{:02x}{:02x}".format(red, green, blue).upper()
+# Funcion que recibe tres componenetes de color t retorna una cadena en formato #RRGGBB
+def rgb_a_hexadecimal(red: int, green: int, blue: int) -> str:
+    r = int(np.clip(round(red), 0, 255))
+    g = int(np.clip(round(green), 0, 255))
+    b = int(np.clip(round(blue), 0, 255))
+    return f"#{r:02X}{g:02X}{b:02X}"
