@@ -8,6 +8,7 @@ Original file is located at
 """
 
 import cv2
+import numpy as np
 from Clasificacion import clasificacion_de_figuras
 from Lector import rgb_a_hexadecimal
 
