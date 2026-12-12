@@ -12,10 +12,10 @@ import numpy as np
 from Clasificacion import clasificacion_de_figuras
 from Lector import rgb_a_hexadecimal
 
-def obten_color_contorno(imagen_rgb: np.ndaarray, contornos: np.ndarray) -> str :
+def obten_color_contorno(imagen_rgb: np.ndarray, contornos: np.ndarray) -> str :
     alto, ancho = imagen_rgb.shape[:2]
     mascara = np.zeros((alto,ancho), dtype = np.uint8)
-    cv.drawContours(mascara, [contornos], -1, 255, thickness =-1)
+    cv2.drawContours(mascara, [contornos], -1, 255, thickness =-1)
     
     if cv2.countNonZero(mascara) > 0
 
