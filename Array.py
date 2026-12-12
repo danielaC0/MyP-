@@ -17,7 +17,7 @@ def obten_color_contorno(imagen_rgb: np.ndarray, contornos: np.ndarray) -> str :
     mascara = np.zeros((alto,ancho), dtype = np.uint8)
     cv2.drawContours(mascara, [contornos], -1, 255, thickness =-1)
     
-    if cv2.countNonZero(mascara) > 0
+    #if cv2.countNonZero(mascara) > 0
 
 def analizar_arreglo_figuras(contornos, imagen):
     if not contornos:
