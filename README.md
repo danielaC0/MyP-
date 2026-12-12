@@ -1,7 +1,6 @@
 # MyP-
 Integrantes: 
-
-Rodriguez Becerril Alejandro
-Martinez Flores Ashley
-Cabrera Galindo Daniela Crisel
-Delgadillo Rodriguez Erika Gabriela
+1. Rodriguez Becerril Alejandro
+2. Martinez Flores Ashley
+3. Cabrera Galindo Daniela Crisel
+4. Delgadillo Rodriguez Erika Gabriela
